@@ -3,10 +3,10 @@
   "private": true,
   "version": "0.0.0",
   "scripts": {
-    "dev": "OPENWORK_DEV_MODE=1 next dev --hostname 0.0.0.0",
+    "dev": "node init && OPENWORK_DEV_MODE=1 next dev --hostname 0.0.0.0",
     "prebuild": "pnpm --dir ../../../packages/email build && pnpm --dir ../../../packages/ui build",
-    "build": "next build",
-    "start": "next start --hostname 0.0.0.0",
+    "build": "node init && next build",
+    "start": "node init && next start --hostname 0.0.0.0",
     "lint": "next lint"
   },
   "dependencies": {

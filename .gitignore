@@ -23,8 +23,6 @@ apps/desktop/resources/sidecars/
 apps/desktop/server/
 
 # Env
-.env
-.env.*
 !.env.example
 # The migration-release fragment is committed only on the tagged
 # migration-release commit and removed by 03-post-migration-cleanup.mjs.
@@ -61,3 +59,7 @@ opencode.jsonc
 .claude/*
 .security
 transcript-analysis
+branch_structure.json
+temp_auto_push.bat
+temp_interactive_push.bat
+config.bat
